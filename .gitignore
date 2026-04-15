@@ -1,0 +1,16 @@
+.env
+node_modules/
+data/
+logs/
+__pycache__/
+score.json
+dist/
+build/
+coverage/
+.env.example
+*.log
+*.tmp
+*.temp
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
